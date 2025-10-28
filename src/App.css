@@ -11,7 +11,6 @@ h3 {
   font-family: "Nunito", sans-serif;
 }
 
-/* Sidebar */
 .sidebar {
   position: fixed;
   top: 0;
@@ -22,7 +21,6 @@ h3 {
   z-index: 20;
 }
 
-/* Navbar */
 .navbar {
   position: fixed;
   top: 0;
@@ -70,7 +68,6 @@ h3 {
   flex: 1;
   min-width: 300px;
 }
-/* Responsividade */
 @media (max-width: 1024px) {
   .dashboard {
     margin-left: 220px;

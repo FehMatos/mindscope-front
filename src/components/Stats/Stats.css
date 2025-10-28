@@ -3,11 +3,11 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%; /* ✅ ocupa 100% do container pai */
-  max-width: 800px; /* opcional, mantém o tamanho máximo */
+  width: 100%;
+  max-width: 800px;
   margin-bottom: -40px;
-  flex-wrap: wrap; /* ✅ permite quebrar em várias linhas */
-  gap: 20px; /* opcional, espaço entre os cards */
+  flex-wrap: wrap;
+  gap: 20px;
 }
 .statcard-row {
   display: flex;
@@ -19,7 +19,7 @@
   margin-left: 10px;
 }
 .statcard-title {
-  flex: 1 1 250px; /* ocupa ao menos 250px, cresce até preencher */
+  flex: 1 1 250px;
   margin-bottom: 15px;
 }
 .statcard-title-img {
