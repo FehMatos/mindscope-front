@@ -10,17 +10,17 @@ export default function RecentActivity() {
         <img src={bluebarIcon} alt="Bar" className="recentactivity-bar" />{" "}
         Recent Activity
       </h3>
-      {recentActivity.map((recentActivity, index) => (
-        <div key={index}>
+      {recentActivity.map((item, index) => (
+        <div className="recentactivity-item" key={index}>
           <p className="recentactivity-title">
             <img
-              src={recentActivity.icon}
+              src={item.icon}
               alt="Activity Icon"
               className="recentactivity-icon"
             />
-            {recentActivity.title}
+            {item.title}
           </p>
-          <span className="recentactivity-date">{recentActivity.date}</span>
+          <span className="recentactivity-date">{item.date}</span>
         </div>
       ))}
     </>

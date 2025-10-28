@@ -1,9 +1,7 @@
-/* App Geral */
 .app {
-  display: flex;
-  background-color: #f5f6fa;
   min-height: 100vh;
   font-family: "Nunito", sans-serif;
+  background-color: #fdfdfd;
 }
 h1,
 h2,
@@ -38,9 +36,10 @@ h3 {
 .dashboard {
   margin-left: 240px;
   margin-top: 100px;
-  padding: 20px 40px;
+  padding: 20px;
   flex: 1;
-  width: calc(100% - 220px);
+  width: calc(100% - 240px);
+  box-sizing: border-box;
 }
 
 .dashboard-title {
@@ -55,71 +54,15 @@ h3 {
   gap: 40px;
   flex-wrap: wrap;
 }
-
 .left-column {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  flex: 2;
-  min-width: 500px;
+  flex: 2 1 0;
+  min-width: 0;
 }
 
 .recent-activity {
-  flex: 1;
-  min-width: 300px;
-}
-@media (max-width: 1024px) {
-  .dashboard {
-    margin-left: 220px;
-    padding: 15px 20px;
-  }
-}
-
-@media (max-width: 768px) {
-  .dashboard {
-    margin-left: 0;
-    margin-top: 140px;
-    padding: 15px;
-  }
-
-  .navbar {
-    left: 0;
-    right: 0;
-    padding: 0 10px;
-  }
-
-  .dashboard-top {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .left-column {
-    width: 100%;
-  }
-
-  .recent-activity {
-    width: 100%;
-    align-self: flex-start;
-  }
-
-  .sidebar {
-    position: fixed;
-    left: -220px;
-    transition: left 0.3s;
-  }
-
-  .sidebar.open {
-    left: 0;
-  }
-}
-
-@media (max-width: 480px) {
-  .dashboard-title {
-    font-size: 22px;
-  }
-}
-@media (max-width: 900px) {
-  .left-column {
-    min-width: 100%;
-  }
+  flex: 1 1 0;
+  min-width: 0;
 }

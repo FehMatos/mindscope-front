@@ -4,6 +4,7 @@ import "./Navbar.css";
 import SearchIcon from "../../assets/icons/search.png";
 import NotificationIcon from "../../assets/icons/notifications.png";
 import photo from "../../assets/images/Anouk.png";
+import dropdownIcon from "../../assets/icons/dropdown.png";
 
 export default function Navbar() {
   const [showInput, setShowInput] = useState(false);
@@ -35,7 +36,7 @@ export default function Navbar() {
           <div className="dropdown-container">
             <p className="navbar-user">
               <img src={photo} alt="User" className="navbar-img" />
-              Anouk de Vries <img src="/icons/dropdown.png" alt="" />{" "}
+              Anouk de Vries <img src={dropdownIcon} alt="" />{" "}
             </p>
           </div>
         </div>

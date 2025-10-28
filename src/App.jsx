@@ -1,7 +1,7 @@
 import "./App.css";
 import Navbar from "./components/Navbar/Navbar";
 import Sidebar from "./components/Sidebar/Sidebar";
-import Stats from "./components/Stats/Stats";
+import StatsLayout from "./components/Stats/StatsLayout";
 import RecentActivity from "./components/RecentActivity/RecentActivity";
 import NewEmployees from "./components/NewEmployees/NewEmployee";
 
@@ -16,7 +16,7 @@ function App() {
 
         <div className="dashboard-top">
           <div className="left-column">
-            <Stats />
+            <StatsLayout />
             <NewEmployees />
           </div>
 
