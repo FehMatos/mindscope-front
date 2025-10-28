@@ -1,16 +1,13 @@
 import { recentActivity } from "../../data/recentActivityData";
 import "./RecentActivity.css";
+import bluebarIcon from "../../assets/icons/bluebar.png";
 
 export default function RecentActivity() {
   return (
     <>
       <h3>
         {" "}
-        <img
-          src="/icons/bluebar.png"
-          alt="Bar"
-          className="recentactivity-bar"
-        />{" "}
+        <img src={bluebarIcon} alt="Bar" className="recentactivity-bar" />{" "}
         Recent Activity
       </h3>
       {recentActivity.map((recentActivity, index) => (

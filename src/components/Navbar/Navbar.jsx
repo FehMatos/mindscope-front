@@ -1,6 +1,10 @@
 import { useState } from "react";
 import "./Navbar.css";
 
+import SearchIcon from "../../assets/icons/search.png";
+import NotificationIcon from "../../assets/icons/notifications.png";
+import photo from "../../assets/images/Anouk.png";
+
 export default function Navbar() {
   const [showInput, setShowInput] = useState(false);
   return (
@@ -19,18 +23,18 @@ export default function Navbar() {
             className="navbar-btns"
             onClick={() => setShowInput((prev) => !prev)}
           >
-            <img src="/icons/search.png" alt="Search" />
+            <img src={SearchIcon} alt="Search" />
           </button>
           <div className="dropdown-container">
             <button className="navbar-btns">
               {" "}
-              <img src="/icons/notifications.png" alt="Notification" />
+              <img src={NotificationIcon} alt="Notification" />
             </button>
             <div className="dropdown-menu"></div>
           </div>
           <div className="dropdown-container">
             <p className="navbar-user">
-              <img src="/images/Anouk.png" alt="User" className="navbar-img" />
+              <img src={photo} alt="User" className="navbar-img" />
               Anouk de Vries <img src="/icons/dropdown.png" alt="" />{" "}
             </p>
           </div>

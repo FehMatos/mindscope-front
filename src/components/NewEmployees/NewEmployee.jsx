@@ -1,17 +1,13 @@
 import { newEmployees } from "../../data/newEmployeesData";
 import "./NewEmployee.css";
-
+import bluebarIcon from "../../assets/icons/bluebar.png";
 export default function NewEmployee() {
   return (
     <>
       <h3 className="newemployee-h3">
         {" "}
-        <img
-          src="/icons/bluebar.png"
-          alt="Bar"
-          className="newemployee-bar"
-        />{" "}
-        New Employees
+        <img src={bluebarIcon} alt="Bar" className="newemployee-bar" /> New
+        Employees
       </h3>
       <div className="newemployee-div">
         <p className="newemployee-title">Name </p>

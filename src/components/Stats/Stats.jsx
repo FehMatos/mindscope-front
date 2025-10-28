@@ -1,6 +1,12 @@
 import { statsData } from "../../data/statsData";
 import "./Stats.css";
 
+import upIcon from "../../assets/icons/up.png";
+import downIcon from "../../assets/icons/down.png";
+import documentIcon from "../../assets/icons/document.png";
+import userIcon from "../../assets/icons/user.png";
+import briefcaseIcon from "../../assets/icons/briefcase.png";
+
 export default function Stats() {
   return (
     <>
@@ -8,7 +14,7 @@ export default function Stats() {
         <p className="statcard-title">
           {" "}
           <img
-            src="/icons/user.png"
+            src={userIcon}
             alt="Open Positions"
             className="statcard-title-img"
             color=""
@@ -17,7 +23,7 @@ export default function Stats() {
         </p>
         <p className="statcard-title">
           <img
-            src="/icons/document.png"
+            src={documentIcon}
             alt="Open Positions"
             className="statcard-title-img"
           />
@@ -25,7 +31,7 @@ export default function Stats() {
         </p>
         <p className="statcard-title">
           <img
-            src="/icons/briefcase.png"
+            src={briefcaseIcon}
             alt="Open Positions"
             className="statcard-title-img"
           />
@@ -41,11 +47,7 @@ export default function Stats() {
         <div className="statcard-row">
           <p className="statcard-growth">
             <span style={{ color: "green" }}>
-              <img
-                src="/icons/up.png"
-                alt="Up Icon"
-                style={{ marginRight: "6px" }}
-              />{" "}
+              <img src={upIcon} alt="Up Icon" style={{ marginRight: "6px" }} />{" "}
               {statsData[0].growth}%{" "}
             </span>
             this month
@@ -53,7 +55,7 @@ export default function Stats() {
           <p className="statcard-growth">
             <span style={{ color: "red" }}>
               <img
-                src="/icons/down.png"
+                src={downIcon}
                 alt="Down Icon"
                 style={{ marginRight: "6px" }}
               />{" "}
@@ -63,11 +65,7 @@ export default function Stats() {
           </p>
           <p className="statcard-growth">
             <span style={{ color: "green" }}>
-              <img
-                src="/icons/up.png"
-                alt="Up Icon"
-                style={{ marginRight: "6px" }}
-              />
+              <img src={upIcon} alt="Up Icon" style={{ marginRight: "6px" }} />
               {statsData[2].growth}%
             </span>{" "}
             this month
