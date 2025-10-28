@@ -25,6 +25,9 @@ function App() {
           </div>
         </div>
       </main>
+      <footer className="app-footer">
+        <p>Powered by f:fthm:nds</p>
+      </footer>
     </div>
   );
 }
