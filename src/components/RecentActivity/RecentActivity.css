@@ -1,0 +1,21 @@
+.recentactivity-title {
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+.recentactivity-icon {
+  margin-right: 18px;
+  width: 19px;
+  margin-bottom: -18px;
+}
+.recentactivity-date {
+  margin-top: -5px;
+  color: #625c55;
+  margin-left: 36px;
+  font-size: 13px;
+}
+.recentactivity-bar {
+  margin-bottom: -10px;
+  margin-right: 10px;
+}

@@ -1,0 +1,66 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.dropdown-container {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  top: 100%;
+  right: 0;
+  background: gray;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 8px;
+  opacity: 0;
+  transform: translateY(-5px);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.dropdown-container:hover .dropdown-menu {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.dropdown-menu p {
+  margin: 0;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.dropdown-menu p:hover {
+  background-color: #f3f3f3;
+}
+.navbar-btns {
+  background-color: transparent;
+  border-radius: 50%;
+  padding: 10px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #625c55;
+  cursor: pointer;
+}
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 20px;
+  cursor: pointer;
+}
+.navbar-img {
+  border-radius: 50%;
+}

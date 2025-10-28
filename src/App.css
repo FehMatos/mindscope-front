@@ -1,0 +1,123 @@
+/* App Geral */
+.app {
+  display: flex;
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  font-family: "Nunito", sans-serif;
+}
+h1,
+h2,
+h3 {
+  font-family: "Nunito", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 220px;
+  background-color: #fff;
+  z-index: 20;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 220px;
+  right: 0;
+  height: 70px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 30;
+}
+
+.dashboard {
+  margin-left: 240px;
+  margin-top: 100px;
+  padding: 20px 40px;
+  flex: 1;
+  width: calc(100% - 220px);
+}
+
+.dashboard-title {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 2;
+  min-width: 500px;
+}
+
+.recent-activity {
+  flex: 1;
+  min-width: 300px;
+}
+/* Responsividade */
+@media (max-width: 1024px) {
+  .dashboard {
+    margin-left: 220px;
+    padding: 15px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    margin-left: 0;
+    margin-top: 140px;
+    padding: 15px;
+  }
+
+  .navbar {
+    left: 0;
+    right: 0;
+    padding: 0 10px;
+  }
+
+  .dashboard-top {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .left-column {
+    width: 100%;
+  }
+
+  .recent-activity {
+    width: 100%;
+    align-self: flex-start;
+  }
+
+  .sidebar {
+    position: fixed;
+    left: -220px;
+    transition: left 0.3s;
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-title {
+    font-size: 22px;
+  }
+}

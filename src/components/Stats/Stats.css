@@ -1,0 +1,42 @@
+.statcard-div,
+.statcard-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 800px;
+  margin-bottom: -40px;
+}
+.statcard-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.statcard-openpositions {
+  margin-left: 10px;
+}
+
+.statcard-title {
+  margin-bottom: 15px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+}
+.statcard-title-img {
+  margin-right: 15px;
+}
+.statcard-growth {
+  margin-top: 15px;
+  color: gray;
+}
+.statcard-value1 {
+  margin-left: 0px;
+  font-size: 28px;
+}
+.statcard-value2 {
+  margin-left: 20px;
+  font-size: 28px;
+}
+.statcard-value3 {
+  margin-right: 120px;
+  font-size: 28px;
+}

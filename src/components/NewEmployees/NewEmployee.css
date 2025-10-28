@@ -1,0 +1,98 @@
+.newemployee-div {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 16px;
+  font-weight: 600;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.newemployee-title {
+  color: gray;
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+}
+
+.employee-row {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  align-items: start;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  margin-bottom: -20px;
+}
+.newemployee-div,
+.employee-row {
+  grid-template-columns: 2fr 2fr 150px;
+}
+
+.name-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.name-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.newemployee-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.newemployee-bar {
+  margin-bottom: -10px;
+  margin-right: 10px;
+}
+
+.newemployee-name {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  margin: 0;
+}
+.newemployee-role {
+  margin: 0;
+  font-size: 13px;
+  color: #777;
+  margin-left: 55px;
+}
+
+.email-cell .newemployee-email {
+  margin: 0;
+  color: #555;
+  word-break: break-word;
+}
+
+.joined-cell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.joined-cell .newemployee-joined {
+  margin-right: 90px;
+  color: #888;
+}
+
+@media (max-width: 900px) {
+  .newemployee-div {
+    display: none;
+  }
+  .employee-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .joined-cell {
+    justify-content: flex-start;
+  }
+}
+.newemployee-h3 {
+  margin-top: 40px;
+  margin-bottom: -10px;
+}
